@@ -5,6 +5,12 @@ moves to **test** and **prod** only through the Controller, after it passed belo
 approval. Newest first. Each entry: the changes (pull requests) and where it ran. Update this file in the PR
 that records a release reaching prod (README → Releasing).
 
+## v1.9.13 — 2026-11-14
+
+Ran in: test ✅ 2026-12-05 · prod ✅ 2026-12-05
+
+- Docs: MVP 2 closed ([#85](https://github.com/goawaygoofficial/goawaygo_app_frontend/pull/85))
+
 ## v1.9.12 — 2026-11-14
 
 Ran in: test ✅ 2026-11-14 · prod ✅ 2026-11-14
